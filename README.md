@@ -1,40 +1,92 @@
-## Hi, I'm Aneesh.
+<h1 align="center">Hi, I'm Aneesh Srinivas</h1>
 
-I enjoy building software, working on backend systems, and solving problems.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=6366F1&center=true&vCenter=true&width=650&lines=Java+%26+Spring+Boot;Backend+Development+%7C+REST+APIs;Data+Structures+%26+Algorithms" alt="Java and backend development" />
+</p>
 
-Currently focusing on Java, Spring Boot, data structures and algorithms, and system design.
+## About Me
 
-### Tech stack
+Information Technology undergraduate interested in backend development and software engineering. I work with Java, Spring Boot, Python and FastAPI, and enjoy building REST APIs and understanding how software systems work.
 
-**Languages**
+Currently focusing on data structures, algorithms and backend engineering.
 
-<img src="https://skillicons.dev/icons?i=java,python,ts,js,c,cpp&theme=dark" alt="Java, Python, TypeScript, JavaScript, C, C++" height="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" alt="SQL" height="40" />
+## Connect
 
-Java, Python, TypeScript, JavaScript, C, C++, SQL
+<p align="left">
+  <a href="https://linkedin.com/in/aneesh-srinivas"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="40" height="40" alt="LinkedIn" title="LinkedIn" /></a>
+</p>
 
-**Frameworks & runtimes**
+## Coding Profiles
 
-<img src="https://skillicons.dev/icons?i=spring,fastapi,react,angular,nodejs,express&theme=dark" alt="Spring Boot, FastAPI, React, Angular, Node.js, Express.js" height="40" />
+<p align="left">
+  <a href="https://leetcode.com/AneeshSrinivas45/"><img src="https://cdn.simpleicons.org/leetcode/FFA116" width="38" height="38" alt="LeetCode" title="LeetCode" /></a>
+  &nbsp; <a href="https://codolio.com/profile/AneeshSri">Codolio</a>
+</p>
 
-Spring Boot, FastAPI, React, Angular, Node.js, Express.js
+## Tech Stack
 
-**Data systems**
+### Core Stack
 
-<img src="https://skillicons.dev/icons?i=postgres,redis,kafka&theme=dark" alt="PostgreSQL, Redis, Apache Kafka" height="40" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java&theme=dark" width="40" height="40" alt="Java" title="Java" />
+  &nbsp; <img src="https://skillicons.dev/icons?i=spring&theme=dark" width="40" height="40" alt="Spring Boot" title="Spring Boot" />
+  &nbsp; <img src="https://skillicons.dev/icons?i=python&theme=dark" width="40" height="40" alt="Python" title="Python" />
+  &nbsp; <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="40" height="40" alt="FastAPI" title="FastAPI" />
+  &nbsp; <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="40" height="40" alt="Node.js" title="Node.js" />
+  &nbsp; <img src="https://skillicons.dev/icons?i=express&theme=dark" width="40" height="40" alt="Express.js" title="Express.js" />
+</p>
 
-PostgreSQL, Redis, Apache Kafka
+### Databases & Messaging
 
-**Tools & cloud**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="40" height="40" alt="PostgreSQL" title="PostgreSQL" />
+  &nbsp; <img src="https://skillicons.dev/icons?i=redis&theme=dark" width="40" height="40" alt="Redis" title="Redis" />
+  &nbsp; <img src="https://skillicons.dev/icons?i=kafka&theme=dark" width="40" height="40" alt="Apache Kafka" title="Apache Kafka" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,aws,vercel&theme=dark" alt="Git, GitHub, Docker, AWS S3, Vercel" height="40" />
+### Frontend & Web
 
-Git, GitHub, Docker, AWS S3, Vercel
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="40" height="40" alt="TypeScript" title="TypeScript" />
+  &nbsp; <img src="https://skillicons.dev/icons?i=js&theme=dark" width="40" height="40" alt="JavaScript" title="JavaScript" />
+  &nbsp; <img src="https://skillicons.dev/icons?i=react&theme=dark" width="40" height="40" alt="React" title="React" />
+  &nbsp; <img src="https://skillicons.dev/icons?i=angular&theme=dark" width="40" height="40" alt="Angular" title="Angular" />
+</p>
 
-### Coding
+### Other Languages
 
-[LeetCode](https://leetcode.com/AneeshSrinivas45) · [Repositories](https://github.com/aneeshsrinivas?tab=repositories)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c&theme=dark" width="40" height="40" alt="C" title="C" /> &nbsp; <img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="40" height="40" alt="C++" title="C++" /> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" width="40" height="40" alt="SQL" title="SQL" />
+</p>
 
-### Contributions
+### Tools & Cloud
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git&theme=dark" width="40" height="40" alt="Git" title="Git" />
+  &nbsp; <img src="https://skillicons.dev/icons?i=github&theme=dark" width="40" height="40" alt="GitHub" title="GitHub" />
+  &nbsp; <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="40" height="40" alt="Docker" title="Docker" />
+  &nbsp; <img src="https://skillicons.dev/icons?i=aws&theme=dark" width="40" height="40" alt="AWS S3" title="AWS S3" />
+  &nbsp; <img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="40" height="40" alt="Vercel" title="Vercel" />
+</p>
+
+## LeetCode Stats
+
+<p align="center">
+  <a href="https://leetcode.com/AneeshSrinivas45/"><img src="https://leetcard.jacoblin.cool/AneeshSrinivas45?theme=dark&amp;font=Fira%20Code&amp;ext=heatmap" alt="LeetCode statistics and activity" /></a>
+</p>
+
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=aneeshsrinivas&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aneeshsrinivas&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=aneeshsrinivas&amp;theme=transparent&amp;hide_border=true" alt="GitHub streak" />
+</p>
+
+## Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aneeshsrinivas/aneeshsrinivas/output/github-snake-dark.svg" />
