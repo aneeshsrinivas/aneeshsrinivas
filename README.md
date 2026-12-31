@@ -69,17 +69,17 @@ Currently focusing on data structures, algorithms and backend engineering.
   &nbsp; <img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="40" height="40" alt="Vercel" title="Vercel" />
 </p>
 
-## LeetCode Stats
-
-<p align="center">
-  <a href="https://leetcode.com/AneeshSrinivas45/"><img src="https://leetcard.jacoblin.cool/AneeshSrinivas45?theme=dark&amp;font=Fira%20Code&amp;ext=heatmap" alt="LeetCode statistics and activity" /></a>
-</p>
-
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aneeshsrinivas&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aneeshsrinivas&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" alt="Top languages" />
+  <a href="https://github.com/aneeshsrinivas?tab=overview"><img src="https://img.shields.io/badge/GitHub-Contributions-24292f?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub contributions" /></a>
+  &nbsp;
+  <a href="https://github.com/aneeshsrinivas?tab=repositories"><img src="https://img.shields.io/badge/Explore-Repositories-24292f?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore repositories" /></a>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aneeshsrinivas&amp;theme=github_dark" alt="GitHub statistics" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aneeshsrinivas&amp;theme=github_dark" alt="Repository languages" />
 </p>
 
 <p align="center">
